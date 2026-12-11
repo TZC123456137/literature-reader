@@ -1,0 +1,35 @@
+# 密钥与本地配置（绝对不能提交）
+.env
+.env.local
+
+# 运行期产物
+outputs/
+*.log
+.papers/
+
+# 评测数据（含你论文的具体页码，属于本地测试集）
+search_ground_truth.json
+eval_result_*.md
+
+# 本地文档生成
+make_doc.py
+*.docx
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# 打包产物
+build/
+dist/
+*.egg-info/
+
+# IDE
+.idea/
+.vscode/
+
+# 系统
+.DS_Store
+Thumbs.db

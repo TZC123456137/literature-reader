@@ -1,0 +1,11 @@
+[browser]
+# 关掉首次运行时的邮箱询问和使用统计
+gatherUsageStats = false
+
+[server]
+port = 8501
+headless = false
+fileWatcherType = "auto"
+
+[theme]
+base = "dark"
