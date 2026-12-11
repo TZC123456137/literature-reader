@@ -11,10 +11,6 @@ outputs/
 search_ground_truth.json
 eval_result_*.md
 
-# 本地文档生成
-make_doc.py
-*.docx
-
 # Python
 __pycache__/
 *.py[cod]
